@@ -1,0 +1,99 @@
+.wpgc-admin-wrap {
+    margin: 20px;
+}
+
+.wpgc-admin-header {
+    background: #fff;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    margin-bottom: 20px;
+}
+
+.wpgc-admin-title {
+    color: #23282d;
+    font-size: 24px;
+    margin: 0;
+}
+
+.wpgc-admin-subtitle {
+    color: #666;
+    margin: 10px 0 0 0;
+}
+
+.wpgc-admin-content {
+    background: #fff;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+.wpgc-form-group {
+    margin-bottom: 20px;
+}
+
+.wpgc-form-group label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+.wpgc-form-group input[type="text"],
+.wpgc-form-group input[type="password"],
+.wpgc-form-group textarea {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ddd;
+    border-radius: 3px;
+}
+
+.wpgc-form-group textarea {
+    height: 100px;
+    resize: vertical;
+}
+
+.wpgc-button {
+    background: #007cba;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 3px;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.wpgc-button:hover {
+    background: #005a87;
+}
+
+.wpgc-button-secondary {
+    background: #6c757d;
+}
+
+.wpgc-button-secondary:hover {
+    background: #545b62;
+}
+
+.wpgc-status {
+    padding: 4px 8px;
+    border-radius: 3px;
+    font-size: 12px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.wpgc-status-success {
+    background: #d4edda;
+    color: #155724;
+}
+
+.wpgc-status-warning {
+    background: #fff3cd;
+    color: #856404;
+}
+
+.wpgc-status-error {
+    background: #f8d7da;
+    color: #721c24;
+}

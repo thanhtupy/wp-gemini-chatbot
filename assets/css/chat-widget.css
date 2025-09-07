@@ -1,0 +1,565 @@
+/**
+ * WP Gemini Chatbot - Enhanced Chat Widget Styles
+ * Version: 2.0
+ */
+
+/* Base Widget */
+.wpgc-chat-widget {
+    position: fixed;
+    z-index: 999999;
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+    font-size: 14px;
+    line-height: 1.4;
+    color: #333;
+}
+
+/* Position Variants */
+.wpgc-position-bottom-right {
+    bottom: 20px;
+    right: 20px;
+}
+
+.wpgc-position-bottom-left {
+    bottom: 20px;
+    left: 20px;
+}
+
+.wpgc-position-top-right {
+    top: 20px;
+    right: 20px;
+}
+
+.wpgc-position-top-left {
+    top: 20px;
+    left: 20px;
+}
+
+/* Chat Toggle Button */
+.wpgc-chat-toggle {
+    width: 60px;
+    height: 60px;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border-radius: 50%;
+    cursor: pointer;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+    transition: all 0.3s ease;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.wpgc-chat-toggle:hover {
+    transform: scale(1.1);
+    box-shadow: 0 6px 25px rgba(0, 0, 0, 0.2);
+}
+
+.wpgc-chat-icon {
+    font-size: 24px;
+    color: white;
+}
+
+.wpgc-chat-badge {
+    position: absolute;
+    top: -5px;
+    right: -5px;
+    background: #ff4757;
+    color: white;
+    border-radius: 50%;
+    width: 20px;
+    height: 20px;
+    font-size: 12px;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.1); }
+    100% { transform: scale(1); }
+}
+
+/* Chat Container */
+.wpgc-chat-container {
+    position: absolute;
+    bottom: 80px;
+    right: 0;
+    width: 350px;
+    height: 500px;
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.15);
+    display: none;
+    flex-direction: column;
+    overflow: hidden;
+    transition: all 0.3s ease;
+}
+
+.wpgc-chat-container.wpgc-chat-open {
+    display: flex;
+}
+
+.wpgc-chat-container.wpgc-chat-expanded {
+    width: 500px;
+    height: 600px;
+}
+
+/* Chat Header */
+.wpgc-chat-header {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 15px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-radius: 12px 12px 0 0;
+}
+
+.wpgc-chat-title {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.wpgc-chat-avatar {
+    font-size: 20px;
+}
+
+.wpgc-chat-name {
+    font-weight: 600;
+    font-size: 16px;
+}
+
+.wpgc-chat-actions {
+    display: flex;
+    gap: 5px;
+}
+
+.wpgc-chat-minimize,
+.wpgc-chat-close {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 18px;
+    cursor: pointer;
+    padding: 5px;
+    border-radius: 4px;
+    transition: background-color 0.2s ease;
+}
+
+.wpgc-chat-minimize:hover,
+.wpgc-chat-close:hover {
+    background: rgba(255, 255, 255, 0.2);
+}
+
+/* Chat Messages */
+.wpgc-chat-messages {
+    flex: 1;
+    padding: 20px;
+    overflow-y: auto;
+    background: #f8f9fa;
+}
+
+.wpgc-chat-messages::-webkit-scrollbar {
+    width: 6px;
+}
+
+.wpgc-chat-messages::-webkit-scrollbar-track {
+    background: #f1f1f1;
+    border-radius: 3px;
+}
+
+.wpgc-chat-messages::-webkit-scrollbar-thumb {
+    background: #c1c1c1;
+    border-radius: 3px;
+}
+
+.wpgc-chat-messages::-webkit-scrollbar-thumb:hover {
+    background: #a8a8a8;
+}
+
+/* Welcome Message */
+.wpgc-chat-welcome {
+    text-align: center;
+    padding: 30px 20px;
+    color: #666;
+}
+
+.wpgc-welcome-icon {
+    font-size: 48px;
+    margin-bottom: 15px;
+}
+
+.wpgc-welcome-text {
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+/* Messages */
+.wpgc-message {
+    margin-bottom: 15px;
+    display: flex;
+    flex-direction: column;
+}
+
+.wpgc-message-user {
+    align-items: flex-end;
+}
+
+.wpgc-message-ai {
+    align-items: flex-start;
+}
+
+.wpgc-message-error {
+    align-items: center;
+}
+
+.wpgc-message-warning {
+    align-items: center;
+}
+
+.wpgc-message-handoff {
+    align-items: center;
+}
+
+.wpgc-message-content {
+    max-width: 80%;
+    padding: 12px 16px;
+    border-radius: 18px;
+    position: relative;
+}
+
+.wpgc-message-user .wpgc-message-content {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    border-bottom-right-radius: 4px;
+}
+
+.wpgc-message-ai .wpgc-message-content {
+    background: white;
+    color: #333;
+    border: 1px solid #e9ecef;
+    border-bottom-left-radius: 4px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.wpgc-message-error .wpgc-message-content {
+    background: #ff4757;
+    color: white;
+    border-radius: 8px;
+}
+
+.wpgc-message-warning .wpgc-message-content {
+    background: #ffa502;
+    color: white;
+    border-radius: 8px;
+}
+
+.wpgc-message-handoff .wpgc-message-content {
+    background: #2ed573;
+    color: white;
+    border-radius: 8px;
+}
+
+.wpgc-message-text {
+    margin-bottom: 5px;
+    word-wrap: break-word;
+}
+
+.wpgc-message-time {
+    font-size: 11px;
+    opacity: 0.7;
+}
+
+.wpgc-message-user .wpgc-message-time {
+    text-align: right;
+}
+
+/* Handoff Actions */
+.wpgc-handoff-actions {
+    margin-top: 10px;
+    text-align: center;
+}
+
+.wpgc-handoff-contact {
+    background: rgba(255, 255, 255, 0.2);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    color: white;
+    padding: 8px 16px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-size: 12px;
+    transition: all 0.2s ease;
+}
+
+.wpgc-handoff-contact:hover {
+    background: rgba(255, 255, 255, 0.3);
+    transform: translateY(-1px);
+}
+
+/* Chat Input */
+.wpgc-chat-input-container {
+    padding: 15px 20px;
+    background: white;
+    border-top: 1px solid #e9ecef;
+}
+
+.wpgc-chat-input-wrapper {
+    display: flex;
+    align-items: flex-end;
+    gap: 10px;
+}
+
+.wpgc-chat-input {
+    flex: 1;
+    border: 1px solid #e9ecef;
+    border-radius: 20px;
+    padding: 10px 15px;
+    font-size: 14px;
+    resize: none;
+    outline: none;
+    transition: border-color 0.2s ease;
+    max-height: 120px;
+    min-height: 40px;
+}
+
+.wpgc-chat-input:focus {
+    border-color: #667eea;
+    box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.1);
+}
+
+.wpgc-chat-send {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border: none;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s ease;
+    flex-shrink: 0;
+}
+
+.wpgc-chat-send:hover {
+    transform: scale(1.1);
+    box-shadow: 0 4px 12px rgba(102, 126, 234, 0.3);
+}
+
+.wpgc-send-icon {
+    font-size: 16px;
+    color: white;
+}
+
+/* Typing Indicator */
+.wpgc-chat-typing {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 0;
+    color: #666;
+    font-size: 12px;
+}
+
+.wpgc-typing-indicator {
+    display: flex;
+    gap: 3px;
+}
+
+.wpgc-typing-indicator span {
+    width: 6px;
+    height: 6px;
+    background: #667eea;
+    border-radius: 50%;
+    animation: typing 1.4s infinite ease-in-out;
+}
+
+.wpgc-typing-indicator span:nth-child(1) { animation-delay: -0.32s; }
+.wpgc-typing-indicator span:nth-child(2) { animation-delay: -0.16s; }
+
+@keyframes typing {
+    0%, 80%, 100% {
+        transform: scale(0.8);
+        opacity: 0.5;
+    }
+    40% {
+        transform: scale(1);
+        opacity: 1;
+    }
+}
+
+/* Chat Footer */
+.wpgc-chat-footer {
+    padding: 10px 20px;
+    background: #f8f9fa;
+    border-top: 1px solid #e9ecef;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 12px;
+    color: #666;
+}
+
+.wpgc-chat-status {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.wpgc-chat-actions-footer {
+    display: flex;
+    gap: 10px;
+}
+
+.wpgc-chat-clear,
+.wpgc-chat-expand {
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 5px;
+    border-radius: 4px;
+    transition: background-color 0.2s ease;
+    font-size: 14px;
+}
+
+.wpgc-chat-clear:hover,
+.wpgc-chat-expand:hover {
+    background: rgba(0, 0, 0, 0.1);
+}
+
+/* Theme Variants */
+.wpgc-theme-dark {
+    color: #fff;
+}
+
+.wpgc-theme-dark .wpgc-chat-container {
+    background: #2c3e50;
+}
+
+.wpgc-theme-dark .wpgc-chat-messages {
+    background: #34495e;
+}
+
+.wpgc-theme-dark .wpgc-message-ai .wpgc-message-content {
+    background: #34495e;
+    color: #fff;
+    border-color: #4a5f7a;
+}
+
+.wpgc-theme-dark .wpgc-chat-input {
+    background: #34495e;
+    color: #fff;
+    border-color: #4a5f7a;
+}
+
+.wpgc-theme-dark .wpgc-chat-footer {
+    background: #2c3e50;
+    border-color: #4a5f7a;
+}
+
+/* Responsive Design */
+@media (max-width: 480px) {
+    .wpgc-chat-container {
+        width: calc(100vw - 40px);
+        height: calc(100vh - 120px);
+        bottom: 80px;
+        right: 20px;
+        left: 20px;
+    }
+    
+    .wpgc-chat-container.wpgc-chat-expanded {
+        width: calc(100vw - 40px);
+        height: calc(100vh - 120px);
+    }
+    
+    .wpgc-position-bottom-left,
+    .wpgc-position-bottom-right {
+        bottom: 10px;
+    }
+    
+    .wpgc-position-top-left,
+    .wpgc-position-top-right {
+        top: 10px;
+    }
+}
+
+/* Animation Classes */
+.wpgc-fade-in {
+    animation: fadeIn 0.3s ease-in;
+}
+
+.wpgc-slide-up {
+    animation: slideUp 0.3s ease-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+@keyframes slideUp {
+    from { transform: translateY(20px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+}
+
+/* Loading States */
+.wpgc-loading {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    color: #666;
+}
+
+.wpgc-loading::after {
+    content: '';
+    width: 20px;
+    height: 20px;
+    border: 2px solid #f3f3f3;
+    border-top: 2px solid #667eea;
+    border-radius: 50%;
+    animation: spin 1s linear infinite;
+    margin-left: 10px;
+}
+
+@keyframes spin {
+    0% { transform: rotate(0deg); }
+    100% { transform: rotate(360deg); }
+}
+
+/* Accessibility */
+.wpgc-chat-widget:focus-within {
+    outline: 2px solid #667eea;
+    outline-offset: 2px;
+}
+
+.wpgc-chat-toggle:focus,
+.wpgc-chat-input:focus,
+.wpgc-chat-send:focus {
+    outline: 2px solid #667eea;
+    outline-offset: 2px;
+}
+
+/* High Contrast Mode */
+@media (prefers-contrast: high) {
+    .wpgc-chat-widget {
+        border: 2px solid #000;
+    }
+    
+    .wpgc-message-content {
+        border: 1px solid #000;
+    }
+}
+
+/* Reduced Motion */
+@media (prefers-reduced-motion: reduce) {
+    .wpgc-chat-widget * {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+    }
+}
